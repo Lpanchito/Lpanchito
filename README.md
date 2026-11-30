@@ -1,4 +1,4 @@
-# Hi, I'm Elkin Stevan Ortiz 👋
+# Hi, I'm Johan Moralez 👋
 
 🎓 Systems Engineering student at **Universidad de los Llanos, Colombia**, interested in software development, databases, algorithms, and problem-solving. I enjoy building practical applications, developing games, and exploring ways to use technology to solve real-world problems.
 
